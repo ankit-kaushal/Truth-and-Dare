@@ -143,7 +143,7 @@ const GameScreen = () => {
         <div className={styles.title}>Spin the Bottle</div>
         <div className={styles.bottle_container}>
           <img
-            src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/356608/bottle.png"
+            src="https://res.cloudinary.com/dm4rbcqca/image/upload/v1797162201/wjepob6xillriugl9scc.webp"
             alt="Bottle"
             onClick={spinBottle}
             style={{ transform: `rotate(${gameState.rotation}deg)` }}

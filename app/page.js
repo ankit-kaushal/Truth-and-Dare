@@ -121,7 +121,7 @@ export default function Home() {
             transition={{ duration: 2, type: "spring" }}
           >
             <Image
-              src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/356608/bottle.png"
+              src="https://res.cloudinary.com/dm4rbcqca/image/upload/v1797162201/wjepob6xillriugl9scc.webp"
               alt="Spinning Bottle"
               width={200}
               height={400}
